@@ -15,7 +15,7 @@ Create case:
 **Start date is important for observations** 
 
 ```
-./cime/scripts/create_newcase --run-unsupported --res TL319_t232 --compset G_JRA_DA --case /glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008 --ninst 3 --multi-driver --project P8685005 
+./cime/scripts/create_newcase --run-unsupported --res TL319_t232 --compset G_JRA_DA --case /glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008 --ninst 3 --multi-driver --project P86850054 
 
 ./case.setup   
 ./xmlchange CALENDAR=GREGORIAN 
@@ -24,5 +24,33 @@ Create case:
 ./case.build   
 
 ```
+
+The list of observation sequence files is in
+
+```
+Buildconf/dart.input_data_list
+```
+
+The dart input.nml created by preview_namelists is in 
+
+```
+Buildconf/dartconf/input.nml
+```
+
+To take a look at DATA_ASSIMILATION variables set in the case:
+
+```
+./xmlquery --partial DATA_ASS
+```
+
+DART is the ESP component:
+
+```
+./xmlquery --partial ESP
+```
+
+
+
+
 
 
