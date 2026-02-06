@@ -12,15 +12,15 @@ git checkout dart-cesm3.0-alphabranch
 ```
 
 Create case:  
-**Start date is important for observations**. 
+**Start date is important for observations** 
 
 ```
-./cime/scripts/create_newcase --run-unsupported --res TL319_t232 --compset G_JRA_DA --case /glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008 --ninst 3 --multi-driver --project P8685005. 
+./cime/scripts/create_newcase --run-unsupported --res TL319_t232 --compset G_JRA_DA --case /glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008 --ninst 3 --multi-driver --project P8685005 
 
 ./case.setup   
-./xmlchange CALENDAR=GREGORIAN. 
-./xmlchange DATA_ASSIMILATION_OCN=TRUE. 
-./xmlchange RUN_STARTDATE=2013-04-01. 
+./xmlchange CALENDAR=GREGORIAN 
+./xmlchange DATA_ASSIMILATION_OCN=TRUE 
+./xmlchange RUN_STARTDATE=2013-04-01 
 ./case.build   
 
 ```
