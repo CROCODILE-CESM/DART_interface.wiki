@@ -52,6 +52,11 @@ DART is the ESP component:
 ./xmlquery --partial ESP
 ```
 
+Run:
+
+```
+./case.submit
+```
 
 
 
