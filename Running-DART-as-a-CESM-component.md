@@ -16,7 +16,10 @@ Create case:
 
 ```
 ./cime/scripts/create_newcase --run-unsupported --res TL319_t232 --compset G_JRA_DA --case /glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008 --ninst 3 --multi-driver --project P86850054 
+```
 
+```
+cd glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008
 ./case.setup   
 ./xmlchange CALENDAR=GREGORIAN 
 ./xmlchange DATA_ASSIMILATION_OCN=TRUE 
