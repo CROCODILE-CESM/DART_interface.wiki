@@ -20,12 +20,13 @@ Create case:
 
 ```
 cd glade/work/hkershaw/crocodile_dec2025/cases/da-mom6-test.0008
+./case.setup
 ./xmlchange CALENDAR=GREGORIAN 
 ./xmlchange DATA_ASSIMILATION_OCN=TRUE 
 ./xmlchange RUN_STARTDATE=2013-04-01
-./case.setup   
+./case.setup --reset  
 
-./case.build   
+./case.build    
 
 ```
 
