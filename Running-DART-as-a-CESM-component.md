@@ -55,6 +55,10 @@ DART is the ESP component:
 
 Edit user_nl_dart   
 
+```
+vim user_nml_dart
+```
+
 
 Run:
 
