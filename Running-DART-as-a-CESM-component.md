@@ -5,8 +5,8 @@ Notes on creating, building and submitting a case
 Clone:  
 
 ```
-git clone https://github.com/hkershaw-brown/CESM.git CESM_Feb6 
-cd CESM_Feb6/  
+git clone https://github.com/hkershaw-brown/CESM.git CESM_DA
+cd CESM_DA/  
 git checkout dart-cesm3.0-alphabranch  
 ./bin/git-fleximod update  
 ```
